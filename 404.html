@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found</title>
+<script>
+var m = location.pathname.match(/^\/orderstudio(?:\/(.*))?$/);
+if (m) location.replace("https://orderstudio.pages.dev/" + (m[1] || "") + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>Page not found. <a href="https://orderstudio.pages.dev/">Open OrderStudio</a></p>
+</body>
+</html>
